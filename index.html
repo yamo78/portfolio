@@ -21,10 +21,9 @@
 
     <header id="home">
         <div class="container">
-
             <h1>Mon <span class="highlight">Portfolio</span></h1>
             <p class="description">
-                Étudiant en <strong>1ère année de Bachelor à Epitech</ strong>. 
+                Étudiant en <strong>1ère année de Bachelor à Epitech</strong>. 
                 Passionné par la Cybersécurité.
             </p>
             <div class="cta-group">
@@ -39,60 +38,82 @@
             <h2>Mes Réalisations</h2>
             
             <div class="project-grid">
-                <div class="card" data-category="Data & IA">
-                    <div class="card-tag">IA & Machine Learning</div>
-                    <div class="card-body">
-                        <h3>IA SNCF</h3>
-                        <p>Développement d'un modèle de Machine Learning capable de prédire les retards des trains SNCF en analysant les données historiques.</p>
-                        <div class="tags"><span>Python</span> <span>Scikit-learn</span> <span>Pandas</span></div>
+                <a href="sncf.html" class="card-link">
+                    <div class="card">
+                        <div class="card-tag">IA & Machine Learning</div>
+                        <div class="card-body">
+                            <h3>IA SNCF</h3>
+                            <p>Développement d'un modèle de Machine Learning capable de prédire les retards des trains.</p>
+                            <div class="tags"><span>Python</span> <span>Scikit-learn</span></div>
+                        </div>
                     </div>
-                </div>
+                </a>
 
-                <div class="card" data-category="Web & API">
-                    <div class="card-tag">Web & Intégration</div>
-                    <div class="card-body">
-                        <h3>Roblox Voice Chat</h3>
-                        <p>Projet personnel consistant à créer une interface de chat vocal externe connectée en temps réel à un serveur de jeu Roblox.</p>
-                        <div class="tags"><span>Node.js</span> <span>WebSockets</span> <span>API</span></div>
+                <a href="roblox.html" class="card-link">
+                    <div class="card">
+                        <div class="card-tag">Web & API</div>
+                        <div class="card-body">
+                            <h3>Roblox Voice Chat</h3>
+                            <p>Interface de chat vocal externe connectée en temps réel.</p>
+                            <div class="tags"><span>Node.js</span> <span>WebSockets</span></div>
+                        </div>
                     </div>
-                </div>
+                </a>
 
-                <div class="card" data-category="Mobile Design">
-                    <div class="card-tag">UI/UX Design</div>
-                    <div class="card-body">
-                        <h3>Alot</h3>
-                        <p>Conception d'une application mobile inspirée d'Instagram, dédiée au partage et à la critique de films et séries.</p>
-                        <div class="tags"><span>Figma</span> <span>Prototypage</span> <span>Mobile First</span></div>
+                <a href="alot.html" class="card-link">
+                    <div class="card">
+                        <div class="card-tag">UI/UX Design</div>
+                        <div class="card-body">
+                            <h3>Alot</h3>
+                            <p>Application mobile de partage et critique de films et séries.</p>
+                            <div class="tags"><span>Figma</span> <span>Mobile First</span></div>
+                        </div>
                     </div>
-                </div>
+                </a>
 
-                <div class="card" data-category="Cyber">
-                    <div class="card-tag">Cybersécurité</div>
-                    <div class="card-body">
-                        <h3>CTF Epitech</h3>
-                        <p>Participation et résolution de challenges de sécurité (Capture The Flag) organisés au sein de l'école.</p>
-                        <div class="tags"><span>Pentest</span> <span>Cryptographie</span> <span>Linux</span></div>
+                <a href="cyber.html" class="card-link">
+                    <div class="card">
+                        <div class="card-tag">Cybersécurité</div>
+                        <div class="card-body">
+                            <h3>CTF Epitech</h3>
+                            <p>Résolution de challenges de sécurité et capture de flags.</p>
+                            <div class="tags"><span>Pentest</span> <span>Linux</span></div>
+                        </div>
                     </div>
-                </div>
+                </a>
 
-                <div class="card" data-category="Web">
-                    <div class="card-tag">Développement Web</div>
-                    <div class="card-body">
-                        <h3>Epitech Todo-List</h3>
-                        <p>Premier projet web académique : gestionnaire de tâches optimisé pour l'organisation des modules Epitech.</p>
-                        <div class="tags"><span>HTML</span> <span>CSS</span> <span>JS</span></div>
+                <a href="todo.html" class="card-link">
+                    <div class="card">
+                        <div class="card-tag">Développement Web</div>
+                        <div class="card-body">
+                            <h3>Epitech Todo-List</h3>
+                            <p>Gestionnaire de tâches optimisé pour les modules Epitech.</p>
+                            <div class="tags"><span>HTML</span> <span>CSS</span> <span>JS</span></div>
+                        </div>
                     </div>
-                </div>
-
-                <div class="card" data-category="Hackaton">
-                    <div class="card-tag"> Hackaton </div>
-                    <div class="card-body">
-                        <h3>developpement durable</h3>
-                        <p>Nous avons developper un site web qui reference tout les evenement ecologique de toute les ville en France.</p>
-                        <div class="tags"><span>HTML</span> <span>CSS</span> <span>JS</span></div>
-                    </div>
-                </div>
+                </a>
             </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="container">
+            <h2>Me contacter</h2>
+            <form action="https://formspree.io/f/xaqkeylq" method="POST">
+                <div class="form-group">
+                    <label>Nom :</label>
+                    <input type="text" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label>Email :</label>
+                    <input type="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label>Message :</label>
+                    <textarea name="message" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">Envoyer</button>
+            </form>
         </div>
     </section>
 
