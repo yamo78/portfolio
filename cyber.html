@@ -2,67 +2,76 @@
 <html lang="fr">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Audits, détection et CTF | Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Audits et CTF, un projet de Yamo</title>
+    <meta name="description" content="Je cherche les failles d'un site avec l'accord de son responsable, et je repère les attaques en direct.">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231b3ff0'/%3E%3Ccircle cx='16' cy='16' r='4' fill='%23ffd84a'/%3E%3Ccircle cx='16' cy='16' r='10' fill='none' stroke='%23ffd84a' stroke-width='3'/%3E%3C/svg%3E">
+    <link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="style.css">
+    <script>document.documentElement.classList.add('js')</script>
+    <script src="script.js" defer></script>
 </head>
-<body class="page-cyber">
+<body>
+    <a class="skip" href="#contenu">Aller au contenu</a>
 
-    <div class="project-container">
-        <a href="index.html" class="back-link">← Retour au portfolio</a>
-
-        <header>
-            <h1>Audits, détection et CTF</h1>
-            <p>Mes travaux en cybersécurité, côté attaque et côté défense.</p>
-        </header>
-
-        <div class="grid-layout">
-            <main>
-                <section class="card4">
-                    <h2>Audit d'un site de jeu en ligne</h2>
-                    <p>Audit non destructif du site et du launcher d'une communauté de jeu, à la demande de son responsable. Le client n'est pas nommé.</p>
-                    <p>J'ai rendu un rapport de 17 points classés par gravité, chacun avec son risque et sa correction. L'alerte «&nbsp;critique&nbsp;» du scanner automatique était fausse : je l'ai vérifiée à la main et écartée.</p>
-                </section>
-
-                <section class="card4">
-                    <h2>SentinelX : détecter une attaque en direct</h2>
-                    <p>Projet Epitech : rendre une application observable, puis repérer les attaques avec Wazuh, Prometheus et Grafana.</p>
-                    <p>Testé sur MicroSoc : force brute, injection SQL et traversée de dossiers sont détectées, sans fausse alerte sur 300 requêtes normales.</p>
-                </section>
-
-                <section class="card4">
-                    <h2>CTF</h2>
-                    <p>Exploitation puis correction de failles de l'OWASP Top 10 dans un environnement Docker, et une deuxième série en équipe : cassage de mots de passe, fuzzing et injections.</p>
-                </section>
-
-                <section class="card4">
-                    <h2>Enquête OSINT</h2>
-                    <p>Enquête en équipe sur un cas d'école, uniquement à partir de sources publiques. Chaque affirmation est reliée à une preuve archivée et à un niveau de confiance.</p>
-                </section>
-            </main>
-
-            <aside>
-                <section class="card4">
-                    <h2>En chiffres</h2>
-                    <div class="kpi-container">
-                        <div class="kpi"><h3>17</h3><p>points dans l'audit</p></div>
-                        <div class="kpi"><h3>7/10</h3><p>failles OWASP corrigées</p></div>
-                    </div>
-                </section>
-
-                <section class="card4">
-                    <h2>Technologies</h2>
-                    <div class="tech-list">
-                        <span class="tech-tag1">Burp Suite</span>
-                        <span class="tech-tag1">Nmap</span>
-                        <span class="tech-tag1">SQLMap</span>
-                        <span class="tech-tag1">Wazuh</span>
-                        <span class="tech-tag1">Grafana</span>
-                        <span class="tech-tag1">Linux</span>
-                    </div>
-                </section>
-            </aside>
+    <header class="project-head tone-yellow">
+        <nav class="nav" aria-label="Navigation principale">
+            <a class="brand" href="index.html">Yamo</a>
+            <ul>
+                <li><a href="index.html#projets">Projets</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="intro with-demo">
+            <div>
+                <h1 class="long">Audits et CTF</h1>
+                <p>Je cherche les failles d'un site avec l'accord de son responsable, et je repère les attaques en direct.</p>
+            </div>
+            <div class="demo" data-demo="requests">
+                <div class="requests" role="img" aria-label="300 points : 300 requêtes normales, aucune alerte"></div>
+                <div class="demo-bar">
+                    <button class="button" type="button" data-x="22%" data-y="25%">Force brute</button>
+                    <button class="button" type="button" data-x="48%" data-y="55%">Injection SQL</button>
+                    <button class="button" type="button" data-x="12%" data-y="85%">Traversée de dossiers</button>
+                    <p aria-live="polite">300 requêtes normales, aucune alerte. Lancez une attaque.</p>
+                </div>
+            </div>
         </div>
-    </div>
+    </header>
+
+    <main class="project-body" id="contenu">
+        <div>
+            <section>
+                <h2>Audit d'un site de jeu en ligne</h2>
+                <p>Audit non destructif du site et du launcher d'une communauté de jeu, à la demande de son responsable. Le client n'est pas nommé.</p>
+                <p>J'ai rendu un rapport de 17 points classés par gravité, chacun avec son risque et sa correction. L'alerte «&nbsp;critique&nbsp;» du scanner automatique était fausse : je l'ai vérifiée à la main et écartée.</p>
+            </section>
+            <section>
+                <h2>SentinelX, détecter une attaque en direct</h2>
+                <p>Projet Epitech : rendre une application observable, puis repérer les attaques avec Wazuh, Prometheus et Grafana.</p>
+                <p>Testé sur MicroSoc : force brute, injection SQL et traversée de dossiers sont détectées, sans fausse alerte sur 300 requêtes normales. L'animation reprend ce résultat.</p>
+            </section>
+            <section>
+                <h2>CTF</h2>
+                <p>Exploitation puis correction de failles de l'OWASP Top 10 dans un environnement Docker, avec 7 failles corrigées sur 10. Une deuxième série en équipe : cassage de mots de passe, fuzzing et injections.</p>
+            </section>
+            <section>
+                <h2>Enquête OSINT</h2>
+                <p>Enquête en équipe sur un cas d'école, uniquement à partir de sources publiques. Chaque affirmation est reliée à une preuve archivée et à un niveau de confiance.</p>
+            </section>
+        </div>
+        <dl class="facts">
+            <div>
+                <dt>Contexte</dt>
+                <dd>Une mission et des projets Epitech</dd>
+            </div>
+            <div>
+                <dt>Outils</dt>
+                <dd>Burp Suite, Nmap, SQLMap, Wazuh, Prometheus, Grafana, Linux</dd>
+            </div>
+        </dl>
+    </main>
+
+    <a class="next tone-pink" href="sbires.html">Projet suivant <span>SBIRES</span></a>
 </body>
 </html>

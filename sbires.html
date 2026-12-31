@@ -2,65 +2,89 @@
 <html lang="fr">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>SBIRES | Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>SBIRES, un projet de Yamo</title>
+    <meta name="description" content="Un agent installé sur chaque PC d'un parc, pour le préparer à distance en vérifiant d'abord que c'est la bonne machine.">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231b3ff0'/%3E%3Ccircle cx='16' cy='16' r='4' fill='%23ffd84a'/%3E%3Ccircle cx='16' cy='16' r='10' fill='none' stroke='%23ffd84a' stroke-width='3'/%3E%3C/svg%3E">
+    <link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <script>document.documentElement.classList.add('js')</script>
+    <script src="script.js" defer></script>
 </head>
-<body class="page-sncf">
+<body>
+    <a class="skip" href="#contenu">Aller au contenu</a>
 
-    <div class="project-container">
-        <a href="index.html" class="back-link">← Retour au portfolio</a>
-
-        <header>
-            <h1>SBIRES</h1>
-            <p>L'agent qui relie les PC d'un parc à un serveur central, sous Windows et Linux.</p>
-        </header>
-
-        <div class="grid-layout">
-            <main>
-                <section class="card2">
-                    <h2>Le projet</h2>
-                    <p>SBIRES sert à gérer un parc de PC à distance, par exemple pour préparer une journée portes ouvertes. C'est un projet d'équipe : je suis responsable de l'agent installé sur chaque PC, et je travaille aussi sur l'application web.</p>
-                </section>
-
-                <section class="card2">
-                    <h2>Ce que fait l'agent</h2>
-                    <ul>
-                        <li><strong>Appairer le PC :</strong> il affiche un QR code, une personne autorisée l'approuve.</li>
-                        <li><strong>Rester connecté :</strong> le serveur sait quels PC sont allumés, sans recevoir le nom de l'utilisateur.</li>
-                        <li><strong>Préparer un événement :</strong> il lance les applications demandées, puis les retire à la fin.</li>
-                        <li><strong>Exécuter des commandes :</strong> seulement si l'administrateur du PC l'a permis.</li>
-                    </ul>
-                </section>
-
-                <section class="card2">
-                    <h2>La sécurité</h2>
-                    <p>Chaque PC crée une clé privée qui ne le quitte jamais et reçoit un certificat valable un an. Le PC et le serveur se vérifient l'un l'autre à chaque connexion.</p>
-                </section>
-            </main>
-
-            <aside>
-                <section class="card2">
-                    <h2>En chiffres</h2>
-                    <div class="kpi-container">
-                        <div class="kpi"><h3>2</h3><p>systèmes : Windows et Linux</p></div>
-                    </div>
-                </section>
-
-                <section class="card2">
-                    <h2>Technologies</h2>
-                    <div class="tech-list">
-                        <span class="tech-tag">Rust</span>
-                        <span class="tech-tag">WebSocket</span>
-                        <span class="tech-tag">TLS mutuel</span>
-                        <span class="tech-tag">systemd</span>
-                        <span class="tech-tag">Services Windows</span>
-                        <span class="tech-tag">Angular</span>
-                    </div>
-                </section>
-            </aside>
+    <header class="project-head tone-pink">
+        <nav class="nav" aria-label="Navigation principale">
+            <a class="brand" href="index.html">Yamo</a>
+            <ul>
+                <li><a href="index.html#projets">Projets</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="intro with-demo">
+            <div>
+                <h1>SBIRES</h1>
+                <p>Un agent installé sur chaque PC d'un parc, pour le préparer à distance en vérifiant d'abord que c'est la bonne machine.</p>
+            </div>
+            <div class="demo pairing" data-demo="pairing">
+                <svg viewBox="0 0 640 300" role="img" aria-label="Un PC affiche un QR code, relié à un serveur">
+                    <rect x="6" y="20" width="270" height="200" rx="14" fill="#fff" stroke="#0b1b4d" stroke-width="6"/>
+                    <path d="M110 280h62M141 223v54" stroke="#0b1b4d" stroke-width="10" stroke-linecap="round"/>
+                    <path class="qr" transform="translate(66 45) scale(10)" fill="#0b1b4d" fill-rule="evenodd"/>
+                    <path class="check" d="M92 122l34 34 66-72" fill="none" stroke="#1b3ff0" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path class="link" pathLength="100" d="M280 120C350 120 370 150 446 150"/>
+                    <g fill="#0b1b4d"><rect x="450" y="52" width="180" height="58" rx="10"/><rect x="450" y="121" width="180" height="58" rx="10"/><rect x="450" y="190" width="180" height="58" rx="10"/></g>
+                    <g fill="#ffd84a"><circle cx="478" cy="81" r="8"/><circle cx="478" cy="150" r="8"/><circle cx="478" cy="219" r="8"/></g>
+                </svg>
+                <div class="demo-bar">
+                    <button class="button" type="button">Approuver ce PC</button>
+                    <p aria-live="polite">Le PC affiche un QR code et attend une personne autorisée.</p>
+                </div>
+            </div>
         </div>
-    </div>
+    </header>
+
+    <main class="project-body" id="contenu">
+        <div>
+            <section>
+                <h2>Le projet</h2>
+                <p>SBIRES sert à gérer un parc de PC à distance, par exemple pour préparer une journée portes ouvertes. C'est un projet d'équipe : je suis responsable de l'agent installé sur chaque PC, et je travaille aussi sur l'application web.</p>
+            </section>
+            <section>
+                <h2>Ce que fait l'agent</h2>
+                <ul>
+                    <li><strong>Appairer le PC :</strong> il affiche un QR code, une personne autorisée l'approuve.</li>
+                    <li><strong>Rester connecté :</strong> le serveur sait quels PC sont allumés, sans recevoir le nom de l'utilisateur.</li>
+                    <li><strong>Préparer un événement :</strong> il lance les applications demandées, puis les retire à la fin.</li>
+                    <li><strong>Exécuter des commandes :</strong> seulement si l'administrateur du PC l'a permis.</li>
+                </ul>
+            </section>
+            <section>
+                <h2>La sécurité</h2>
+                <p>Chaque PC crée une clé privée qui ne le quitte jamais et reçoit un certificat valable un an. Le PC et le serveur se vérifient l'un l'autre à chaque connexion.</p>
+            </section>
+        </div>
+        <dl class="facts">
+            <div>
+                <dt>Contexte</dt>
+                <dd>Projet d'équipe</dd>
+            </div>
+            <div>
+                <dt>Mon rôle</dt>
+                <dd>Responsable de l'agent</dd>
+            </div>
+            <div>
+                <dt>Technologies</dt>
+                <dd>Rust, WebSocket, TLS mutuel, systemd, services Windows, Angular</dd>
+            </div>
+            <div>
+                <dt>Systèmes</dt>
+                <dd>Windows et Linux</dd>
+            </div>
+        </dl>
+    </main>
+
+    <a class="next tone-blue" href="jarvis.html">Projet suivant <span>Jarvis</span></a>
 </body>
 </html>

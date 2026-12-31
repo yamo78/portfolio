@@ -2,174 +2,196 @@
 <html lang="fr">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio | Epitech</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Yamo, étudiant à Epitech : sécurité, jeux et assistants vocaux</title>
+    <meta name="description" content="Portfolio de Yamo, étudiant en 2e année à Epitech : outils de sécurité, jeux et assistants vocaux, avec une démo de chaque projet.">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231b3ff0'/%3E%3Ccircle cx='16' cy='16' r='4' fill='%23ffd84a'/%3E%3Ccircle cx='16' cy='16' r='10' fill='none' stroke='%23ffd84a' stroke-width='3'/%3E%3C/svg%3E">
+    <link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <script>document.documentElement.classList.add('js')</script>
+    <script src="script.js" defer></script>
 </head>
 <body>
-    <nav>
-        <div class="container nav-content">
-            <div class="logo">Mon<span>Portfolio</span></div>
+    <a class="skip" href="#projets">Aller aux projets</a>
+
+    <header class="hero tone-blue" id="accueil">
+        <canvas aria-hidden="true"></canvas>
+        <nav class="nav" aria-label="Navigation principale">
+            <a class="brand" href="#accueil">Yamo</a>
             <ul>
-                <li><a href="#home">Accueil</a></li>
-                <li><a href="#projects">Projets</a></li>
+                <li><a href="#projets">Projets</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
-        </div>
-    </nav>
-
-    <header id="home">
-        <div class="container">
-            <h1>Mon <span class="highlight">Portfolio</span></h1>
-            <p class="description">
-                Étudiant en <strong>2e année de Bachelor à Epitech</strong>, passionné par la cybersécurité.
-                Je construis des outils de sécurité, des logiciels et des IA locales.
-            </p>
-            <div class="cta-group">
-                <a href="#projects" class="btn btn-primary">Découvrir mes projets</a>
-                <a href="#contact" class="btn btn-secondary">Me contacter</a>
+        </nav>
+        <div class="hero-text">
+            <h1>Je construis des outils de sécurité, des jeux et des assistants vocaux.</h1>
+            <p>Yamo, étudiant en 2e année de Bachelor à Epitech.</p>
+            <div class="actions">
+                <a class="button" href="#projets">Voir les projets</a>
+                <button class="button plain" type="button" data-echo>Envoyer un écho</button>
             </div>
         </div>
+        <p class="hint">Touchez le bleu : l'onde révèle les murs cachés. L'idée vient d'Écho, un de mes jeux.</p>
     </header>
 
-    <section id="projects">
-        <div class="container">
-            <h2>Projets principaux</h2>
-
-            <div class="project-grid">
-                <a href="microsoc.html" class="card-link">
-                    <div class="card">
-                        <div class="card-tag">Cybersécurité</div>
-                        <div class="card-body">
-                            <h3>MicroSoc</h3>
-                            <p>Plateforme qui scanne la sécurité d'un site, le surveille et détecte les attaques.</p>
-                            <div class="tags"><span>Python</span> <span>FastAPI</span> <span>Docker</span></div>
+    <main>
+        <section class="stage tone-mist" id="projets">
+            <h2>Choisissez un projet</h2>
+            <div class="projects">
+                <article id="microsoc" data-tone="tone-mist">
+                    <h3><button type="button" aria-expanded="false" aria-controls="panel-microsoc">MicroSoc</button></h3>
+                    <div class="panel" id="panel-microsoc">
+                        <div class="demo">
+                            <img src="microsoc.png" width="1028" height="482" alt="Rapport MicroSoc d'un site de démonstration : note E, 52 sur 100, un problème critique, trois moyens et quatre faibles">
                         </div>
+                        <p>Il scanne la sécurité d'un site, lui donne une note et explique comment corriger chaque problème.</p>
+                        <a href="microsoc.html">En savoir plus sur MicroSoc</a>
                     </div>
-                </a>
-
-                <a href="cyber.html" class="card-link">
-                    <div class="card">
-                        <div class="card-tag">Cybersécurité</div>
-                        <div class="card-body">
-                            <h3>Audits, détection et CTF</h3>
-                            <p>Audit d'un site de jeu, détection d'attaques en direct, CTF et enquête OSINT.</p>
-                            <div class="tags"><span>Pentest</span> <span>Wazuh</span> <span>Linux</span></div>
+                </article>
+                <article id="cyber" data-tone="tone-yellow">
+                    <h3><button type="button" aria-expanded="false" aria-controls="panel-cyber">Audits et CTF</button></h3>
+                    <div class="panel" id="panel-cyber">
+                        <div class="demo" data-demo="requests">
+                            <div class="requests" role="img" aria-label="300 points : 300 requêtes normales, aucune alerte"></div>
+                            <div class="demo-bar">
+                                <button class="button" type="button" data-x="22%" data-y="25%">Force brute</button>
+                                <button class="button" type="button" data-x="48%" data-y="55%">Injection SQL</button>
+                                <button class="button" type="button" data-x="12%" data-y="85%">Traversée de dossiers</button>
+                                <p aria-live="polite">300 requêtes normales, aucune alerte. Lancez une attaque.</p>
+                            </div>
                         </div>
+                        <p>Je cherche les failles d'un site avec l'accord de son responsable, et je repère les attaques en direct.</p>
+                        <a href="cyber.html">En savoir plus sur Audits et CTF</a>
                     </div>
-                </a>
-
-                <a href="sbires.html" class="card-link">
-                    <div class="card">
-                        <div class="card-tag">Système & réseau</div>
-                        <div class="card-body">
-                            <h3>SBIRES</h3>
-                            <p>Agent qui relie les PC d'un parc à un serveur central, sous Windows et Linux.</p>
-                            <div class="tags"><span>Rust</span> <span>TLS mutuel</span> <span>WebSocket</span></div>
+                </article>
+                <article id="sbires" data-tone="tone-pink">
+                    <h3><button type="button" aria-expanded="false" aria-controls="panel-sbires">SBIRES</button></h3>
+                    <div class="panel" id="panel-sbires">
+                        <div class="demo pairing" data-demo="pairing">
+                            <svg viewBox="0 0 640 300" role="img" aria-label="Un PC affiche un QR code, relié à un serveur">
+                                <rect x="6" y="20" width="270" height="200" rx="14" fill="#fff" stroke="#0b1b4d" stroke-width="6"/>
+                                <path d="M110 280h62M141 223v54" stroke="#0b1b4d" stroke-width="10" stroke-linecap="round"/>
+                                <path class="qr" transform="translate(66 45) scale(10)" fill="#0b1b4d" fill-rule="evenodd"/>
+                                <path class="check" d="M92 122l34 34 66-72" fill="none" stroke="#1b3ff0" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path class="link" pathLength="100" d="M280 120C350 120 370 150 446 150"/>
+                                <g fill="#0b1b4d"><rect x="450" y="52" width="180" height="58" rx="10"/><rect x="450" y="121" width="180" height="58" rx="10"/><rect x="450" y="190" width="180" height="58" rx="10"/></g>
+                                <g fill="#ffd84a"><circle cx="478" cy="81" r="8"/><circle cx="478" cy="150" r="8"/><circle cx="478" cy="219" r="8"/></g>
+                            </svg>
+                            <div class="demo-bar">
+                                <button class="button" type="button">Approuver ce PC</button>
+                                <p aria-live="polite">Le PC affiche un QR code et attend une personne autorisée.</p>
+                            </div>
                         </div>
+                        <p>Un agent installé sur chaque PC d'un parc, pour le préparer à distance en vérifiant d'abord que c'est la bonne machine.</p>
+                        <a href="sbires.html">En savoir plus sur SBIRES</a>
                     </div>
-                </a>
-
-                <a href="jarvis.html" class="card-link">
-                    <div class="card">
-                        <div class="card-tag">IA locale</div>
-                        <div class="card-body">
-                            <h3>Jarvis</h3>
-                            <p>Assistant vocal qui tourne sur mon PC et relit la sécurité de mon code.</p>
-                            <div class="tags"><span>Python</span> <span>Ollama</span> <span>Semgrep</span></div>
+                </article>
+                <article id="jarvis" data-tone="tone-blue">
+                    <h3><button type="button" aria-expanded="false" aria-controls="panel-jarvis">Jarvis</button></h3>
+                    <div class="panel" id="panel-jarvis">
+                        <div class="demo voice" data-demo="voice">
+                            <canvas aria-hidden="true"></canvas>
+                            <ol>
+                                <li>Il entend son nom</li>
+                                <li>Il écrit ce que vous dites</li>
+                                <li>Il réfléchit, sur le PC</li>
+                                <li>Il répond à voix haute</li>
+                            </ol>
+                            <div class="demo-bar">
+                                <button class="button" type="button">Dire « Jarvis »</button>
+                                <p>Une animation des quatre étapes, sans micro.</p>
+                            </div>
                         </div>
+                        <p>Un assistant vocal en français qui tourne sur mon PC, et qui relit la sécurité de mon code.</p>
+                        <a href="jarvis.html">En savoir plus sur Jarvis</a>
                     </div>
-                </a>
-
-                <a href="echo.html" class="card-link">
-                    <div class="card">
-                        <div class="card-tag">Jeu vidéo</div>
-                        <div class="card-body">
-                            <h3>Écho</h3>
-                            <p>Jeu d'horreur à l'écholocalisation, jouable à deux en réseau.</p>
-                            <div class="tags"><span>Java</span> <span>LibGDX</span> <span>Sockets</span></div>
+                </article>
+                <article id="echo" data-tone="tone-ink">
+                    <h3><button type="button" aria-expanded="false" aria-controls="panel-echo">Écho</button></h3>
+                    <div class="panel" id="panel-echo">
+                        <div class="demo maze" data-demo="maze">
+                            <canvas aria-hidden="true"></canvas>
+                            <div class="demo-bar">
+                                <button class="button" type="button">Claquer de la langue</button>
+                                <p aria-live="polite">Touchez le noir pour voir les murs.</p>
+                            </div>
                         </div>
+                        <p>Un jeu d'horreur où l'on est aveugle : il faut faire du bruit pour voir, mais une créature écoute.</p>
+                        <a href="echo.html">En savoir plus sur Écho</a>
                     </div>
-                </a>
-
-                <a href="codewash.html" class="card-link">
-                    <div class="card">
-                        <div class="card-tag">Qualité & performance</div>
-                        <div class="card-body">
-                            <h3>CodeWash</h3>
-                            <p>Reprise d'un jeu sans tests : 890 tests ajoutés en équipe, 41 % plus léger.</p>
-                            <div class="tags"><span>React</span> <span>Electron</span> <span>Playwright</span></div>
+                </article>
+                <article id="codewash" data-tone="tone-yellow">
+                    <h3><button type="button" aria-expanded="false" aria-controls="panel-codewash">CodeWash</button></h3>
+                    <div class="panel" id="panel-codewash">
+                        <div class="demo race" data-demo="race">
+                            <dl>
+                                <div data-s="7.3"><dt>Avant <output>7,3 s</output></dt><dd><i></i></dd></div>
+                                <div data-s="0.7"><dt>Après, une fois installé <output>0,7 s</output></dt><dd><i></i></dd></div>
+                            </dl>
+                            <div class="demo-bar">
+                                <button class="button" type="button">Lancer les deux</button>
+                                <p>Du lancement au premier affichage, en temps réel.</p>
+                            </div>
                         </div>
+                        <p>Un jeu pour enfants repris sans aucun test : stabilisé, allégé, et lancé environ dix fois plus vite une fois installé.</p>
+                        <a href="codewash.html">En savoir plus sur CodeWash</a>
                     </div>
-                </a>
+                </article>
             </div>
+        </section>
 
-            <h2 class="more">Autres projets</h2>
+        <section class="others tone-white">
+            <h2>Aussi réalisés</h2>
+            <ul>
+                <li>
+                    <h3><a href="sncf.html">TARDIS</a></h3>
+                    <p>Prédit les retards des trains de la SNCF.</p>
+                    <p>Python, Scikit-learn</p>
+                </li>
+                <li>
+                    <h3>Persona</h3>
+                    <p>Un chatbot qui envoie chaque jour une newsletter IA adaptée à chaque lecteur, avec un modèle local.</p>
+                    <p>n8n, PostgreSQL, Ollama</p>
+                </li>
+                <li>
+                    <h3>Laverie</h3>
+                    <p>Réserver une machine dans une laverie partagée : un QR code, un calendrier, installable sur téléphone.</p>
+                    <p>JavaScript, Supabase</p>
+                </li>
+                <li>
+                    <h3>Job Aggregator</h3>
+                    <p>Rassemble des offres d'emploi tech. Réalisé en équipe.</p>
+                    <p>React, Node.js, MySQL</p>
+                </li>
+            </ul>
+        </section>
 
-            <div class="project-grid">
-                <a href="sncf.html" class="card-link">
-                    <div class="card">
-                        <div class="card-tag">Machine learning</div>
-                        <div class="card-body">
-                            <h3>TARDIS</h3>
-                            <p>Prédiction des retards de trains de la SNCF.</p>
-                            <div class="tags"><span>Python</span> <span>Scikit-learn</span></div>
-                        </div>
-                    </div>
-                </a>
-
-                <div class="card">
-                    <div class="card-tag">IA & automatisation</div>
-                    <div class="card-body">
-                        <h3>Persona</h3>
-                        <p>Chatbot qui envoie chaque jour une newsletter IA adaptée à chaque lecteur, avec un modèle local.</p>
-                        <div class="tags"><span>n8n</span> <span>PostgreSQL</span> <span>Ollama</span></div>
-                    </div>
-                </div>
-
-                <div class="card">
-                    <div class="card-tag">Application web</div>
-                    <div class="card-body">
-                        <h3>Laverie</h3>
-                        <p>Réservation des machines d'une laverie partagée : un QR code, un calendrier, installable sur téléphone.</p>
-                        <div class="tags"><span>JavaScript</span> <span>Supabase</span> <span>PWA</span></div>
-                    </div>
-                </div>
-
-                <div class="card">
-                    <div class="card-tag">Développement web</div>
-                    <div class="card-body">
-                        <h3>Job Aggregator</h3>
-                        <p>Recherche d'offres d'emploi tech, réalisée en équipe.</p>
-                        <div class="tags"><span>React</span> <span>Node.js</span> <span>MySQL</span></div>
-                    </div>
-                </div>
+        <section class="contact tone-pink" id="contact">
+            <div>
+                <h2>Écrivez-moi</h2>
+                <p>Une question sur un projet, un site à vérifier, une équipe à rejoindre : je vous réponds par email.</p>
             </div>
-        </div>
-    </section>
-
-    <section id="contact">
-        <div class="container">
-            <h2>Me contacter</h2>
             <form action="https://formspree.io/f/xaqkeylq" method="POST">
-                <div class="form-group">
-                    <label>Nom :</label>
-                    <input type="text" name="name" required>
+                <div>
+                    <label for="name">Nom</label>
+                    <input type="text" id="name" name="name" autocomplete="name" required>
                 </div>
-                <div class="form-group">
-                    <label>Email :</label>
-                    <input type="email" name="email" required>
+                <div>
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" autocomplete="email" required>
                 </div>
-                <div class="form-group">
-                    <label>Message :</label>
-                    <textarea name="message" rows="5" required></textarea>
+                <div>
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
                 </div>
-                <button type="submit" class="btn btn-primary">Envoyer</button>
+                <button type="submit" class="button">Envoyer le message</button>
             </form>
-        </div>
-    </section>
+        </section>
+    </main>
 
-    <script src="script.js"></script>
+    <footer class="footer tone-ink">
+        <p>Yamo, Epitech Paris</p>
+        <a href="https://github.com/yamo78">GitHub</a>
+    </footer>
 </body>
 </html>

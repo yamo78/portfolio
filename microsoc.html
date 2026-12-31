@@ -2,66 +2,70 @@
 <html lang="fr">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MicroSoc | Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>MicroSoc, un projet de Yamo</title>
+    <meta name="description" content="Il scanne la sécurité d'un site, lui donne une note et explique comment corriger chaque problème.">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231b3ff0'/%3E%3Ccircle cx='16' cy='16' r='4' fill='%23ffd84a'/%3E%3Ccircle cx='16' cy='16' r='10' fill='none' stroke='%23ffd84a' stroke-width='3'/%3E%3C/svg%3E">
+    <link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="style.css">
+    <script>document.documentElement.classList.add('js')</script>
+    <script src="script.js" defer></script>
 </head>
-<body class="page-cyber">
+<body>
+    <a class="skip" href="#contenu">Aller au contenu</a>
 
-    <div class="project-container">
-        <a href="index.html" class="back-link">← Retour au portfolio</a>
-
-        <header>
-            <h1>MicroSoc</h1>
-            <p>Une plateforme qui scanne la sécurité d'un site et surveille les attaques.</p>
-        </header>
-
-        <div class="grid-layout">
-            <main>
-                <section class="card4">
-                    <h2>Le projet</h2>
-                    <img src="microsoc.png" alt="Rapport MicroSoc d'un site de démonstration : note E, 52 sur 100, un problème critique" class="shot">
-                    <p>On donne l'adresse d'un site, MicroSoc le contrôle et rend une note, la liste des problèmes et la correction de chacun. La capture montre le scan d'un faux site, volontairement mal configuré.</p>
-                </section>
-
-                <section class="card4">
-                    <h2>Ce qu'elle fait</h2>
-                    <ul>
-                        <li><strong>Scanner :</strong> en-têtes, TLS, DNS, ports, sous-domaines, secrets et dépendances, avec des outils comme Nmap, Nuclei, ffuf et Trivy.</li>
-                        <li><strong>Surveiller :</strong> scans planifiés et alerte quand la surface d'attaque change.</li>
-                        <li><strong>Détecter :</strong> un mini-SIEM reçoit les journaux et relie une attaque à une faille déjà connue du site.</li>
-                        <li><strong>Partager :</strong> rapports en HTML, CSV, JSON et SARIF.</li>
-                    </ul>
-                </section>
-
-                <section class="card4">
-                    <h2>Sa propre sécurité</h2>
-                    <p>Double authentification, protection CSRF, limite d'essais et refus des adresses internes. J'ai relu mon propre code et corrigé cinq failles, dont une qui permettait d'essayer des mots de passe sans laisser de trace.</p>
-                </section>
-            </main>
-
-            <aside>
-                <section class="card4">
-                    <h2>En chiffres</h2>
-                    <div class="kpi-container">
-                        <div class="kpi"><h3>1 919</h3><p>tests automatiques</p></div>
-                    </div>
-                </section>
-
-                <section class="card4">
-                    <h2>Technologies</h2>
-                    <div class="tech-list">
-                        <span class="tech-tag1">Python</span>
-                        <span class="tech-tag1">FastAPI</span>
-                        <span class="tech-tag1">SQLite</span>
-                        <span class="tech-tag1">JavaScript</span>
-                        <span class="tech-tag1">Docker</span>
-                        <span class="tech-tag1">Prometheus</span>
-                        <span class="tech-tag1">Grafana</span>
-                    </div>
-                </section>
-            </aside>
+    <header class="project-head tone-mist">
+        <nav class="nav" aria-label="Navigation principale">
+            <a class="brand" href="index.html">Yamo</a>
+            <ul>
+                <li><a href="index.html#projets">Projets</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="intro with-demo">
+            <div>
+                <h1>MicroSoc</h1>
+                <p>Il scanne la sécurité d'un site, lui donne une note et explique comment corriger chaque problème.</p>
+            </div>
+            <div class="demo">
+                <img src="microsoc.png" width="1028" height="482" alt="Rapport MicroSoc d'un site de démonstration : note E, 52 sur 100, un problème critique, trois moyens et quatre faibles">
+            </div>
         </div>
-    </div>
+    </header>
+
+    <main class="project-body" id="contenu">
+        <div>
+            <section>
+                <h2>Ce qu'il fait</h2>
+                <p>On donne l'adresse d'un site, MicroSoc le contrôle et rend une note, la liste des problèmes et la correction de chacun. L'image montre le scan d'un faux site, volontairement mal configuré.</p>
+                <ul>
+                    <li><strong>Scanner :</strong> en-têtes, TLS, DNS, ports, sous-domaines, secrets et dépendances, avec des outils comme Nmap, Nuclei, ffuf et Trivy.</li>
+                    <li><strong>Surveiller :</strong> scans planifiés et alerte quand la surface d'attaque change.</li>
+                    <li><strong>Détecter :</strong> un mini-SIEM reçoit les journaux et relie une attaque à une faille déjà connue du site.</li>
+                    <li><strong>Partager :</strong> rapports en HTML, CSV, JSON et SARIF.</li>
+                </ul>
+            </section>
+            <section>
+                <h2>Sa propre sécurité</h2>
+                <p>Double authentification, protection CSRF, limite d'essais et refus des adresses internes. J'ai relu mon propre code et corrigé cinq failles, dont une qui permettait d'essayer des mots de passe sans laisser de trace.</p>
+            </section>
+        </div>
+        <dl class="facts">
+            <div>
+                <dt>Contexte</dt>
+                <dd>Projet personnel</dd>
+            </div>
+            <div>
+                <dt>Technologies</dt>
+                <dd>Python, FastAPI, SQLite, JavaScript, Docker, Prometheus, Grafana</dd>
+            </div>
+            <div>
+                <dt>Tests</dt>
+                <dd>1 919 tests automatiques</dd>
+            </div>
+        </dl>
+    </main>
+
+    <a class="next tone-yellow" href="cyber.html">Projet suivant <span>Audits et CTF</span></a>
 </body>
 </html>

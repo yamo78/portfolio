@@ -2,62 +2,75 @@
 <html lang="fr">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Jarvis | Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Jarvis, un projet de Yamo</title>
+    <meta name="description" content="Un assistant vocal en français qui tourne sur mon PC, et qui relit la sécurité de mon code.">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231b3ff0'/%3E%3Ccircle cx='16' cy='16' r='4' fill='%23ffd84a'/%3E%3Ccircle cx='16' cy='16' r='10' fill='none' stroke='%23ffd84a' stroke-width='3'/%3E%3C/svg%3E">
+    <link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <script>document.documentElement.classList.add('js')</script>
+    <script src="script.js" defer></script>
 </head>
-<body class="page-sncf">
+<body>
+    <a class="skip" href="#contenu">Aller au contenu</a>
 
-    <div class="project-container">
-        <a href="index.html" class="back-link">← Retour au portfolio</a>
-
-        <header>
-            <h1>Jarvis</h1>
-            <p>Un assistant vocal en français qui tourne sur mon PC et relit la sécurité de mon code.</p>
-        </header>
-
-        <div class="grid-layout">
-            <main>
-                <section class="card2">
-                    <h2>L'assistant</h2>
-                    <p>On dit « Jarvis », on parle, il répond à voix haute. La reconnaissance vocale, le modèle de langage et la voix fonctionnent sur l'ordinateur. Seuls la météo, les mails et l'agenda passent par internet.</p>
-                </section>
-
-                <section class="card2">
-                    <h2>L'audit de code</h2>
-                    <p>Jarvis relit mes projets avec Semgrep, des règles que j'ai ajoutées et des questions précises posées au modèle. Il a appris 118 failles connues, une par une : reproduire, trouver, corriger.</p>
-                    <p>Sur mes propres sites, 28 attaques jouées en local réussissaient avant correction. Aucune ne passe après.</p>
-                </section>
-
-                <section class="card2">
-                    <h2>Ses limites, mesurées</h2>
-                    <p>Sur du code jamais vu, il trouve 22 failles sur 30 parmi celles qu'il a apprises, et accuse à tort 13 fichiers sains sur 40. Il aide à relire, il ne remplace pas une vérification humaine.</p>
-                </section>
-            </main>
-
-            <aside>
-                <section class="card2">
-                    <h2>En chiffres</h2>
-                    <div class="kpi-container">
-                        <div class="kpi"><h3>118</h3><p>failles apprises</p></div>
-                        <div class="kpi"><h3>28 → 0</h3><p>attaques réussies</p></div>
-                    </div>
-                </section>
-
-                <section class="card2">
-                    <h2>Technologies</h2>
-                    <div class="tech-list">
-                        <span class="tech-tag">Python</span>
-                        <span class="tech-tag">Ollama</span>
-                        <span class="tech-tag">Whisper</span>
-                        <span class="tech-tag">Piper</span>
-                        <span class="tech-tag">PySide6</span>
-                        <span class="tech-tag">Semgrep</span>
-                    </div>
-                </section>
-            </aside>
+    <header class="project-head tone-blue">
+        <nav class="nav" aria-label="Navigation principale">
+            <a class="brand" href="index.html">Yamo</a>
+            <ul>
+                <li><a href="index.html#projets">Projets</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="intro with-demo">
+            <div>
+                <h1>Jarvis</h1>
+                <p>Un assistant vocal en français qui tourne sur mon PC, et qui relit la sécurité de mon code.</p>
+            </div>
+            <div class="demo voice" data-demo="voice">
+                <canvas aria-hidden="true"></canvas>
+                <ol>
+                    <li>Il entend son nom</li>
+                    <li>Il écrit ce que vous dites</li>
+                    <li>Il réfléchit, sur le PC</li>
+                    <li>Il répond à voix haute</li>
+                </ol>
+                <div class="demo-bar">
+                    <button class="button" type="button">Dire « Jarvis »</button>
+                    <p>Une animation des quatre étapes, sans micro.</p>
+                </div>
+            </div>
         </div>
-    </div>
+    </header>
+
+    <main class="project-body" id="contenu">
+        <div>
+            <section>
+                <h2>L'assistant</h2>
+                <p>On dit « Jarvis », on parle, il répond à voix haute. La reconnaissance vocale, le modèle de langage et la voix fonctionnent sur l'ordinateur. Seuls la météo, les mails et l'agenda passent par internet.</p>
+            </section>
+            <section>
+                <h2>L'audit de code</h2>
+                <p>Jarvis relit mes projets avec Semgrep, des règles que j'ai ajoutées et des questions précises posées au modèle. Il a appris 118 failles connues, une par une : reproduire, trouver, corriger.</p>
+                <p>Sur mes propres sites, 28 attaques jouées en local réussissaient avant correction. Aucune ne passe après.</p>
+            </section>
+            <section>
+                <h2>Ses limites, mesurées</h2>
+                <p>Sur du code jamais vu, il trouve 22 failles sur 30 parmi celles qu'il a apprises, et accuse à tort 13 fichiers sains sur 40. Il aide à relire, il ne remplace pas une vérification humaine.</p>
+            </section>
+        </div>
+        <dl class="facts">
+            <div>
+                <dt>Contexte</dt>
+                <dd>Projet personnel</dd>
+            </div>
+            <div>
+                <dt>Technologies</dt>
+                <dd>Python, Ollama, Whisper, Vosk, Piper, PySide6, Semgrep</dd>
+            </div>
+        </dl>
+    </main>
+
+    <a class="next tone-ink" href="echo.html">Projet suivant <span>Écho</span></a>
 </body>
 </html>

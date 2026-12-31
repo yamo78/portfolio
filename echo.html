@@ -2,65 +2,77 @@
 <html lang="fr">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Écho | Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Écho, un projet de Yamo</title>
+    <meta name="description" content="Un jeu d'horreur où l'on est aveugle : il faut faire du bruit pour voir, mais une créature écoute.">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231b3ff0'/%3E%3Ccircle cx='16' cy='16' r='4' fill='%23ffd84a'/%3E%3Ccircle cx='16' cy='16' r='10' fill='none' stroke='%23ffd84a' stroke-width='3'/%3E%3C/svg%3E">
+    <link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <script>document.documentElement.classList.add('js')</script>
+    <script src="script.js" defer></script>
 </head>
-<body class="page-sncf">
+<body>
+    <a class="skip" href="#contenu">Aller au contenu</a>
 
-    <div class="project-container">
-        <a href="index.html" class="back-link">← Retour au portfolio</a>
-
-        <header>
-            <h1>Écho</h1>
-            <p>Un jeu d'horreur où l'on est aveugle : il faut faire du bruit pour voir.</p>
-        </header>
-
-        <div class="grid-layout">
-            <main>
-                <section class="card2">
-                    <h2>Le principe</h2>
-                    <p>Perdu dans un labyrinthe, on claque de la langue et l'écho dessine les murs quelques secondes. Mais une créature aveugle chasse au son : chaque clic montre le chemin et trahit le joueur.</p>
-                </section>
-
-                <section class="card2">
-                    <h2>Ma partie</h2>
-                    <p>Jeu réalisé en binôme, en vue à la première personne. Je me suis occupé de :</p>
-                    <ul>
-                        <li><strong>La créature :</strong> elle écoute, enquête et poursuit selon les bruits qu'elle entend.</li>
-                        <li><strong>Le son :</strong> chaque bruit est placé à gauche ou à droite, selon la distance.</li>
-                        <li><strong>Le mode à deux :</strong> connexion entre deux PC, messages réseau et mouvements fluides.</li>
-                    </ul>
-                </section>
-
-                <section class="card2">
-                    <h2>La méthode</h2>
-                    <p>Document de conception écrit avant le code, diagrammes UML, documentation de chaque classe et tests à chaque ajout.</p>
-                </section>
-            </main>
-
-            <aside>
-                <section class="card2">
-                    <h2>En chiffres</h2>
-                    <div class="kpi-container">
-                        <div class="kpi"><h3>260+</h3><p>tests automatiques</p></div>
-                        <div class="kpi"><h3>2</h3><p>joueurs en réseau</p></div>
-                    </div>
-                </section>
-
-                <section class="card2">
-                    <h2>Technologies</h2>
-                    <div class="tech-list">
-                        <span class="tech-tag">Java 21</span>
-                        <span class="tech-tag">LibGDX</span>
-                        <span class="tech-tag">Sockets</span>
-                        <span class="tech-tag">JUnit</span>
-                        <span class="tech-tag">Gradle</span>
-                    </div>
-                </section>
-            </aside>
+    <header class="project-head tone-ink">
+        <nav class="nav" aria-label="Navigation principale">
+            <a class="brand" href="index.html">Yamo</a>
+            <ul>
+                <li><a href="index.html#projets">Projets</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="intro with-demo">
+            <div>
+                <h1>Écho</h1>
+                <p>Un jeu d'horreur où l'on est aveugle : il faut faire du bruit pour voir, mais une créature écoute.</p>
+            </div>
+            <div class="demo maze" data-demo="maze">
+                <canvas aria-hidden="true"></canvas>
+                <div class="demo-bar">
+                    <button class="button" type="button">Claquer de la langue</button>
+                    <p aria-live="polite">Touchez le noir pour voir les murs.</p>
+                </div>
+            </div>
         </div>
-    </div>
+    </header>
+
+    <main class="project-body" id="contenu">
+        <div>
+            <section>
+                <h2>Le principe</h2>
+                <p>Perdu dans un labyrinthe, on claque de la langue et l'écho dessine les murs quelques secondes. Mais une créature aveugle chasse au son : chaque clic montre le chemin et trahit le joueur. La démo reprend cette idée vue de dessus ; le vrai jeu est à la première personne.</p>
+            </section>
+            <section>
+                <h2>Ma partie</h2>
+                <p>Jeu réalisé en binôme. Je me suis occupé de :</p>
+                <ul>
+                    <li><strong>La créature :</strong> elle écoute, enquête et poursuit selon les bruits qu'elle entend.</li>
+                    <li><strong>Le son :</strong> chaque bruit est placé à gauche ou à droite, selon la distance.</li>
+                    <li><strong>Le mode à deux :</strong> connexion entre deux PC, messages réseau et mouvements fluides.</li>
+                </ul>
+            </section>
+            <section>
+                <h2>La méthode</h2>
+                <p>Document de conception écrit avant le code, diagrammes UML, documentation de chaque classe et tests à chaque ajout.</p>
+            </section>
+        </div>
+        <dl class="facts">
+            <div>
+                <dt>Contexte</dt>
+                <dd>Projet Epitech, en binôme</dd>
+            </div>
+            <div>
+                <dt>Technologies</dt>
+                <dd>Java 21, LibGDX, sockets, JUnit, Gradle</dd>
+            </div>
+            <div>
+                <dt>Tests</dt>
+                <dd>Plus de 260 tests automatiques</dd>
+            </div>
+        </dl>
+    </main>
+
+    <a class="next tone-yellow" href="codewash.html">Projet suivant <span>CodeWash</span></a>
 </body>
 </html>
