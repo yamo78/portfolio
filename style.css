@@ -110,7 +110,6 @@ h1 {
     color: var(--dark); 
 }
 
-
 #projects { 
     background: var(--light-grey); 
     padding: 80px 0; 
@@ -123,7 +122,7 @@ h2 {
 
 .project-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(min(350px, 100%), 1fr));
     gap: 30px;
 
 }
@@ -135,7 +134,6 @@ h2 {
     text-transform: uppercase;
     letter-spacing: 1px;
     margin-bottom: 10px;
-    padding: 20px 25px 0 25px;
 }
 
 .card {
@@ -146,9 +144,10 @@ h2 {
     flex-direction: column;
     transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
     padding: 5%;
+    height: 100%;
 }
 
-.card:hover {
+.card-link:hover .card {
     transform: translateY(-8px);
     box-shadow: 0 20px 40px rgba(0,0,0,0.08);
     border-color: var(--primary);
@@ -215,32 +214,13 @@ h2 {
     transition: transform 0.3s ease;
 }
 
-.card-link:hover {
-    transform: translateY(-8px);
-}
-
-.page-todo { 
-    background-color: #050505; 
-    color: #e2e8f0; 
-    font-family: 'Inter', sans-serif;
-}
 .project-container { 
     max-width: 900px; 
     margin: 0 auto; 
     padding: 40px 20px; 
 }
         
-.card1 { 
-    background: #0f172a; 
-    border: 1px solid #1e293b; 
-    border-radius: 12px; 
-    padding: 30px; 
-    margin-bottom: 20px; 
-}
         
-.accent-yellow { 
-    border-left: 5px solid #eab308; 
-}
 
 .tech-tag { 
     background: #1e293b; 
@@ -261,11 +241,6 @@ h2 {
     background-color: #0f172a; 
     color: #f8fafc; 
     font-family: 'Inter', sans-serif; 
-}
-.project-container1 { 
-    max-width: 1200px; 
-    margin: 0 auto; 
-    padding: 40px 20px; 
 }
         
 .grid-layout { 
@@ -306,24 +281,8 @@ h2 {
     margin-bottom: 20px; 
 }
 
-
-.page-roblox { 
-    background-color: #0a0a0a; 
-    color: #e2e8f0; 
-    font-family: 'Inter', sans-serif; 
-}
         
-.card3 { 
-    background: #171717; 
-    border: 1px solid #450a0a; 
-    border-radius: 12px; 
-    padding: 30px; 
-    margin-bottom: 20px; 
-}
         
-.accent-red { 
-    border-left: 5px solid #ef4444; 
-}
             
         
 
@@ -352,24 +311,73 @@ h2 {
      color: #00ff41; 
     }
 
-
-.page-alot { 
-    background-color: #0f172a; 
-    color: #f8fafc;
-    font-family: 'Inter', sans-serif; 
-}
         
-.card5 { 
-    background: #1e293b; 
-    border: 1px solid #334155; 
-    border-radius: 16px; 
-    padding: 30px; 
-    margin-bottom: 20px; 
-}
         
 .back-link { 
     color: #94a3b8; 
     text-decoration: none; 
     display: block; 
     margin-bottom: 20px; 
+}
+
+.project-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+.project-container header {
+    padding: 40px 0;
+}
+.project-container h2 {
+    font-size: 1.4rem;
+    margin-bottom: 15px;
+    text-align: left;
+}
+.project-container p + p,
+.project-container p + ul {
+    margin-top: 12px;
+}
+.project-container ul {
+    padding-left: 20px;
+}
+.project-container li {
+    margin-bottom: 8px;
+}
+.grid-layout > * {
+    min-width: 0;
+}
+.kpi {
+    text-align: center;
+}
+.page-cyber .kpi h3 {
+    color: inherit;
+}
+.kpi-container {
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.tech-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+.tech-list span {
+    margin: 0;
+}
+.shot {
+    width: 100%;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+.more {
+    margin-top: 80px;
+}
+
+@media (max-width: 760px) {
+    h1 { font-size: 2.2rem; }
+    header { padding: 60px 0; }
+    .grid-layout { grid-template-columns: 1fr; }
+    .container { padding: 0 1rem; }
+    nav ul li { margin-left: 16px; }
+    .cta-group .btn { margin: 5px; }
 }

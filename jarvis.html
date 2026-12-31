@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jarvis | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body class="page-sncf">
+
+    <div class="project-container">
+        <a href="index.html" class="back-link">← Retour au portfolio</a>
+
+        <header>
+            <h1>Jarvis</h1>
+            <p>Un assistant vocal en français qui tourne sur mon PC et relit la sécurité de mon code.</p>
+        </header>
+
+        <div class="grid-layout">
+            <main>
+                <section class="card2">
+                    <h2>L'assistant</h2>
+                    <p>On dit « Jarvis », on parle, il répond à voix haute. La reconnaissance vocale, le modèle de langage et la voix fonctionnent sur l'ordinateur. Seuls la météo, les mails et l'agenda passent par internet.</p>
+                </section>
+
+                <section class="card2">
+                    <h2>L'audit de code</h2>
+                    <p>Jarvis relit mes projets avec Semgrep, des règles que j'ai ajoutées et des questions précises posées au modèle. Il a appris 118 failles connues, une par une : reproduire, trouver, corriger.</p>
+                    <p>Sur mes propres sites, 28 attaques jouées en local réussissaient avant correction. Aucune ne passe après.</p>
+                </section>
+
+                <section class="card2">
+                    <h2>Ses limites, mesurées</h2>
+                    <p>Sur du code jamais vu, il trouve 22 failles sur 30 parmi celles qu'il a apprises, et accuse à tort 13 fichiers sains sur 40. Il aide à relire, il ne remplace pas une vérification humaine.</p>
+                </section>
+            </main>
+
+            <aside>
+                <section class="card2">
+                    <h2>En chiffres</h2>
+                    <div class="kpi-container">
+                        <div class="kpi"><h3>118</h3><p>failles apprises</p></div>
+                        <div class="kpi"><h3>28 → 0</h3><p>attaques réussies</p></div>
+                    </div>
+                </section>
+
+                <section class="card2">
+                    <h2>Technologies</h2>
+                    <div class="tech-list">
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">Ollama</span>
+                        <span class="tech-tag">Whisper</span>
+                        <span class="tech-tag">Piper</span>
+                        <span class="tech-tag">PySide6</span>
+                        <span class="tech-tag">Semgrep</span>
+                    </div>
+                </section>
+            </aside>
+        </div>
+    </div>
+</body>
+</html>

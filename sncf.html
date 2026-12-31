@@ -3,48 +3,55 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Projet TARDIS | SNCF Analytics</title>
+    <title>TARDIS | Portfolio</title>
     <link rel="stylesheet" href="style.css">
- 
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
 </head>
 <body class="page-sncf">
 
     <div class="project-container">
         <a href="index.html" class="back-link">← Retour au portfolio</a>
-        
+
         <header>
-            <h1>TARDIS : Intelligence Artificielle </h1>
-            <p>Prediction des retard des train de la SNCF par model IA.</p>
+            <h1>TARDIS</h1>
+            <p>Prédire les retards des trains de la SNCF avec du machine learning.</p>
         </header>
 
         <div class="grid-layout">
             <main>
                 <section class="card2">
-                    <h2>Objectif du Projet</h2>
-                    <p>Le projet TARDIS est un projet fait pour répondre à une problématique majeure: la gestion des retards des train. En utilisant les Datas qui nous a ete donnée et en faisant different model IA nous devions creer le models le plus performant pour gerer le retard des trains.</p>
+                    <h2>Le projet</h2>
+                    <p>Projet Epitech en équipe : partir d'un historique de retards, le nettoyer, l'analyser, puis comparer plusieurs modèles pour garder le plus performant.</p>
                 </section>
 
                 <section class="card2">
-                    <h2>Architecture Technique</h2>
-                    <img src="image_ca948a.png" alt="Pipeline de données" style="width:100%; border-radius:8px;">
-                    <p style="margin-top:20px;">Le pipeline est composé de quatre étapes : collecte des datas, netoyage des donnée, entraînement du modèle (Random Forest), et déploiement d'un dashboard avec Streamlit.</p>
+                    <h2>Les étapes</h2>
+                    <ul>
+                        <li>Nettoyage et exploration des données.</li>
+                        <li>Entraînement du modèle, une forêt aléatoire.</li>
+                        <li>Tableau de bord interactif avec Streamlit.</li>
+                    </ul>
                 </section>
             </main>
 
             <aside>
-                <div class="card2">
-                    <h2>Indicateurs Clés</h2>
+                <section class="card2">
+                    <h2>En chiffres</h2>
                     <div class="kpi-container">
-                        <div class="kpi"><h3>0.43</h3><p>R²</p></div>
-                        <div class="kpi"><h3>2.01 min</h3><p>MAE</p></div>
+                        <div class="kpi"><h3>0,43</h3><p>R²</p></div>
+                        <div class="kpi"><h3>2,01 min</h3><p>erreur moyenne</p></div>
                     </div>
-                </div>
+                </section>
 
-                <div class="card2">
+                <section class="card2">
                     <h2>Technologies</h2>
-                    <p><span class="tech-tag">Python</span> <span class="tech-tag">Scikit-Learn</span></p>
-                    <p style="margin-top:10px;"><span class="tech-tag">Streamlit</span> <span class="tech-tag">Pandas</span></p>
-                </div>
+                    <div class="tech-list">
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">Scikit-learn</span>
+                        <span class="tech-tag">Pandas</span>
+                        <span class="tech-tag">Streamlit</span>
+                    </div>
+                </section>
             </aside>
         </div>
     </div>

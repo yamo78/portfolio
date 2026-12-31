@@ -3,46 +3,64 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Projet Cyber | OWASP Audit</title>
+    <title>Audits, détection et CTF | Portfolio</title>
     <link rel="stylesheet" href="style.css">
-
 </head>
 <body class="page-cyber">
 
     <div class="project-container">
-        <a href="index.html" class="back-link">> cd ..</a>
-        
+        <a href="index.html" class="back-link">← Retour au portfolio</a>
+
         <header>
-            <h1>[CTF] Audit de Vulnérabilités OWASP</h1>
-            <p>> System Security Assessment initiated...</p>
+            <h1>Audits, détection et CTF</h1>
+            <p>Mes travaux en cybersécurité, côté attaque et côté défense.</p>
         </header>
 
         <div class="grid-layout">
             <main>
                 <section class="card4">
-                    <h2>Objectif de l'Audit</h2>
-                    <p>Le projet consistait a analyser et l'exploiter des failles critiques répertoriées par l'OWASP. L'objectif etait de trouver un moyens de contrer ses failles pour une meuilleur securité.</p>
+                    <h2>Audit d'un site de jeu en ligne</h2>
+                    <p>Audit non destructif du site et du launcher d'une communauté de jeu, à la demande de son responsable. Le client n'est pas nommé.</p>
+                    <p>J'ai rendu un rapport de 17 points classés par gravité, chacun avec son risque et sa correction. L'alerte «&nbsp;critique&nbsp;» du scanner automatique était fausse : je l'ai vérifiée à la main et écartée.</p>
                 </section>
 
                 <section class="card4">
-                    <h2>Méthodologie de Pentest</h2>
-                    <p>Déploiement d'un environnement (Docker). Scan de vulnérabilités avec BurpSuite, suivi de l'exploitation de faille dans le cadre d'un CTF.</p>
+                    <h2>SentinelX : détecter une attaque en direct</h2>
+                    <p>Projet Epitech : rendre une application observable, puis repérer les attaques avec Wazuh, Prometheus et Grafana.</p>
+                    <p>Testé sur MicroSoc : force brute, injection SQL et traversée de dossiers sont détectées, sans fausse alerte sur 300 requêtes normales.</p>
+                </section>
+
+                <section class="card4">
+                    <h2>CTF</h2>
+                    <p>Exploitation puis correction de failles de l'OWASP Top 10 dans un environnement Docker, et une deuxième série en équipe : cassage de mots de passe, fuzzing et injections.</p>
+                </section>
+
+                <section class="card4">
+                    <h2>Enquête OSINT</h2>
+                    <p>Enquête en équipe sur un cas d'école, uniquement à partir de sources publiques. Chaque affirmation est reliée à une preuve archivée et à un niveau de confiance.</p>
                 </section>
             </main>
 
             <aside>
-                <div class="card4">
-                    <h2>Statut</h2>
+                <section class="card4">
+                    <h2>En chiffres</h2>
                     <div class="kpi-container">
-                        <div class="kpi"><h3>7/10</h3><p>Failles patchées</p></div>
+                        <div class="kpi"><h3>17</h3><p>points dans l'audit</p></div>
+                        <div class="kpi"><h3>7/10</h3><p>failles OWASP corrigées</p></div>
                     </div>
-                </div>
+                </section>
 
-                <div class="card4">
-                    <h2>Outils</h2>
-                    <p><span class="tech-tag1">Burp Suite</span> <span class="tech-tag1">Nmap</span></p>
-                    <p style="margin-top:10px;"><span class="tech-tag1">SQLMap</span> <span class="tech-tag1">Linux</span></p>
-                </div>
+                <section class="card4">
+                    <h2>Technologies</h2>
+                    <div class="tech-list">
+                        <span class="tech-tag1">Burp Suite</span>
+                        <span class="tech-tag1">Nmap</span>
+                        <span class="tech-tag1">SQLMap</span>
+                        <span class="tech-tag1">Wazuh</span>
+                        <span class="tech-tag1">Grafana</span>
+                        <span class="tech-tag1">Linux</span>
+                    </div>
+                </section>
             </aside>
         </div>
     </div>
